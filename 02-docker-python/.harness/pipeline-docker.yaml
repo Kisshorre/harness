@@ -8,7 +8,7 @@ pipeline:
     ci:
       codebase:
         connectorRef: Github
-        repoName: harness
+        repoName: Kisshorre/harness
         build: <+input>
   stages:
     - stage:
